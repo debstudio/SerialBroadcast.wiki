@@ -1,4 +1,4 @@
-##Ejemplo:
+#  Ejemplo:
 
 1.Inicie la Aplicación "Serial Broadcast"
 

@@ -25,6 +25,8 @@ Ejemplo:
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/7.png)
 
+8. Haga clic en ejecutar
+
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/8.png)
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/9.png)

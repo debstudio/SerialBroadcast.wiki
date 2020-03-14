@@ -1,4 +1,5 @@
-Ejemplo:
+##Ejemplo:
+
 1.Inicie la Aplicación "Serial Broadcast"
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/1.png)
@@ -17,15 +18,15 @@ Ejemplo:
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/5.png)
 
-6.En mBlock en la pestaña de Objeto instale la extensión "Serial Broadcast"
+5.En mBlock en la pestaña de Objeto instale la extensión "Serial Broadcast"
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/6.png)
 
-7. Escriba el siguiente programa, puede conectar mas de un puerto si lo desea:
+6. Escriba el siguiente programa, puede conectar mas de un puerto si lo desea:
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/7.png)
 
-8. Haga clic en ejecutar
+7. Haga clic en ejecutar
 
 ![Imagen1](https://raw.githubusercontent.com/debstudio/SerialBroadcast/master/img/8.png)
 
